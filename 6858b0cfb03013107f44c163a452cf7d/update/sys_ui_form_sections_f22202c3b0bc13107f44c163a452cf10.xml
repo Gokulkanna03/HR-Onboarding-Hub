@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="f22202c3b0bc13107f44c163a452cf10" sys_domain="global" table="x_snc_hr_onboard_0_onboarding_template" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:21:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0b2202c3b0bc13107f44c163a452cf16</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_hr_onboard_0_onboarding_template" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">f22202c3b0bc13107f44c163a452cf10</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">6069f947b03c13107f44c163a452cff1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:21:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:21:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0b2202c3b0bc13107f44c163a452cf62</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_hr_onboard_0_onboarding_template" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">f22202c3b0bc13107f44c163a452cf10</sys_ui_form>
+            <sys_ui_section caption="General Information" display_value="General Information" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">3e2202c3b0bc13107f44c163a452cf0c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:21:02</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:21:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4f2202c3b0bc13107f44c163a452cf67</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_hr_onboard_0_onboarding_template" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">f22202c3b0bc13107f44c163a452cf10</sys_ui_form>
+            <sys_ui_section caption="Task Configuration" display_value="Task Configuration" name="x_snc_hr_onboard_0_onboarding_template" sys_domain="global" view="Default view">be2202c3b0bc13107f44c163a452cf0e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:21:03</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_hr_onboard_0_onboarding_template</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:21:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f22202c3b0bc13107f44c163a452cf10</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_hr_onboard_0_onboarding_template</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+            <sys_update_name>sys_ui_form_sections_f22202c3b0bc13107f44c163a452cf10</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:21:02</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

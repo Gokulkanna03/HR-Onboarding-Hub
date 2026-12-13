@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=842158000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automatically generate onboarding tasks from applicable active templates when a new employee onboarding record is created.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>generate_employee_onboarding_tasks</internal_name>
+        <label_cache>[{"name":"082d6a76-fe10-4308-85bb-c0a11e3c4869.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"d9308558-a3c0-48cb-bce8-ab0defbc58dc":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.day_1_critical","label":"4 - For Each➛Onboarding Template Record➛Day 1 Critical","reference":"","reference_display":"Day 1 Critical","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"day_1_critical","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["day_1_critical"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.mandatory_task","label":"4 - For Each➛Onboarding Template Record➛Mandatory Task","reference":"","reference_display":"Mandatory Task","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"mandatory_task","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["mandatory_task"]}},{"name":"Created_1.current.joining_date","label":"Trigger - Record Created➛Employee Onboarding Record➛Joining Date","reference":"","reference_display":"Joining Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_hr_onboard_0_employee_onboarding","column_name":"joining_date","choices":[{"order":0.0}],"usedInstances":{"6e666686-e1db-4c56-bc1d-151881b0cfe4":["joining_date"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.task_category","label":"4 - For Each➛Onboarding Template Record➛Task Category","reference":"","reference_display":"Task Category","type":"choice","base_type":"choice","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"task_category","choices":[{"label":"-- None --","reference":false,"sequence":-1.0,"used":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"reference":false,"sequence":100.0,"used":false,"label":"Document Verification","image":"","rawLabel":"Document Verification","selected":false,"missing":false,"value":"document_verification","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Document Verification"}}},{"reference":false,"sequence":200.0,"used":false,"label":"Background Verification","image":"","rawLabel":"Background Verification","selected":false,"missing":false,"value":"background_verification","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Background Verification"}}},{"reference":false,"sequence":300.0,"used":false,"label":"IT Provisioning","image":"","rawLabel":"IT Provisioning","selected":false,"missing":false,"value":"it_provisioning","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"IT Provisioning"}}},{"reference":false,"sequence":400.0,"used":false,"label":"Payroll","image":"","rawLabel":"Payroll","selected":false,"missing":false,"value":"payroll","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Payroll"}}},{"reference":false,"sequence":500.0,"used":false,"label":"Facilities","image":"","rawLabel":"Facilities","selected":false,"missing":false,"value":"facilities","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Facilities"}}},{"reference":false,"sequence":600.0,"used":false,"label":"Induction","image":"","rawLabel":"Induction","selected":false,"missing":false,"value":"induction","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Induction"}}},{"reference":false,"sequence":700.0,"used":false,"label":"Training","image":"","rawLabel":"Training","selected":false,"missing":false,"value":"training","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Training"}}},{"reference":false,"sequence":800.0,"used":false,"label":"Compliance","image":"","rawLabel":"Compliance","selected":false,"missing":false,"value":"compliance","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Compliance"}}}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["task_category"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item","label":"4 - For Each➛Onboarding Template Record","reference":"x_snc_hr_onboard_0_onboarding_template","reference_display":"Onboarding Template","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.employee_action_required","label":"4 - For Each➛Onboarding Template Record➛Employee Action Required","reference":"","reference_display":"Employee Action Required","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"employee_action_required","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee_action_required"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Employee Onboarding Record","reference":"x_snc_hr_onboard_0_employee_onboarding","reference_display":"Employee Onboarding","type":"reference","base_type":"reference","usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee"],"0577eee0-f30a-460b-b9d0-214f24a2391c":["record"],"fb87b435-bfe6-48fb-9d0f-ffdc145d272a":[null],"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f":[null]},"attributes":{}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.employee_instructions","label":"4 - For Each➛Onboarding Template Record➛Employee Instructions","reference":"","reference_display":"Employee Instructions","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"employee_instructions","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee_instructions"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.description","label":"4 - For Each➛Onboarding Template Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"description","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["description"]}},{"name":"082d6a76-fe10-4308-85bb-c0a11e3c4869.Records","label":"1 - Look Up Records➛Onboarding Template Records","reference":"x_snc_hr_onboard_0_onboarding_template","reference_display":"Onboarding Template","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6e666686-e1db-4c56-bc1d-151881b0cfe4.calculated_due_date","label":"5 - Calculate Onboarding Due Date➛Calculated Due Date","reference_display":"Calculated Due Date","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"uiType":"glide_date_time","uiTypeLabel":"Date/Time","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"339223cb-dad1-4467-890d-2ccdefdc3279"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.assignment_group","label":"4 - For Each➛Onboarding Template Record➛Assignment Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"assignment_group","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["assignment_group"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.due_days_offset","label":"4 - For Each➛Onboarding Template Record➛Due Days Offset","reference":"","reference_display":"Due Days Offset","type":"integer","base_type":"integer","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"due_days_offset","choices":[{"order":0.0}],"usedInstances":{}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.template_name","label":"4 - For Each➛Onboarding Template Record➛Template Name","reference":"","reference_display":"Template Name","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"template_name","usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["short_description"],"fb87b435-bfe6-48fb-9d0f-ffdc145d272a":[null],"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f":[null]}},{"name":"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f.Count","label":"6 - Look Up Records➛Count","type":"integer","base_type":"integer","usedInstances":{"40d0e4ee-9b3b-41e4-981e-05f53e2762ce":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>4a8c4253f9b013107f44c5779efe204c</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Generate Employee Onboarding Tasks</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>3ce0c91e754513107f440ff734b1baeb</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:00:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>be44b28fb0b453107f44c163a452cf03</sys_id>
+        <sys_mod_count>47</sys_mod_count>
+        <sys_name>Generate Employee Onboarding Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>sys_hub_flow_be44b28fb0b453107f44c163a452cf03</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:04</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>0de00d1e754513107f440ff734b1ba50</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_variable_value action="delete_multiple" query="document_key=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_hr_onboard_0_employee_onboarding">tasks_generated=false^joining_dateISNOTEMPTY<item endquery="false" field="tasks_generated" goto="false" newquery="false" operator="=" or="false" value="false"/>
+            <item endquery="false" field="joining_date" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:56:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3ce0c91e754513107f440ff734b1baeb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:04</sys_updated_on>
+        <table>x_snc_hr_onboard_0_employee_onboarding</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>be44b28fb0b453107f44c163a452cf03</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:56:04</sys_created_on>
+        <sys_id>fce0c91e754513107f440ff734b1baec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:04</sys_updated_on>
+        <trigger display_value="">3ce0c91e754513107f440ff734b1baeb</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=be44b28fb0b453107f44c163a452cf03^sys_idNOT INfce0c91e754513107f440ff734b1baec"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=be44b28fb0b453107f44c163a452cf03^sys_idNOT IN7244b28fb0b453107f44c163a452cf08"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>be44b28fb0b453107f44c163a452cf03</id>
+        <name>Generate Employee Onboarding Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:00:01</sys_created_on>
+        <sys_id>7244b28fb0b453107f44c163a452cf08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 13:00:01</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7244b28fb0b453107f44c163a452cf08"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=be44b28fb0b453107f44c163a452cf03^sys_idNOT IN3694f2cfb0b453107f44c163a452cf47,7294b2cfb0b453107f44c163a452cf82"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</model>
+        <model_id>be44b28fb0b453107f44c163a452cf03</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_be44b28fb0b453107f44c163a452cf03</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:01:23</sys_created_on>
+        <sys_id>3694f2cfb0b453107f44c163a452cf47</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3694f2cfb0b453107f44c163a452cf47"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</model>
+        <model_id>be44b28fb0b453107f44c163a452cf03</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_be44b28fb0b453107f44c163a452cf03</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:01:23</sys_created_on>
+        <sys_id>7294b2cfb0b453107f44c163a452cf82</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7294b2cfb0b453107f44c163a452cf82"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=be44b28fb0b453107f44c163a452cf03^sys_idNOT IN1a94be8fb0b453107f44c163a452cf7d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:01:22</sys_created_on>
+        <sys_id>1a94be8fb0b453107f44c163a452cf7d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:55:59</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYa2/iOBT9K1E+7UodKQ8opd9mW0ZbaaZdAbOrUacbObEN3jE2kzhp2VH/+17nASEPCgVm6SeEndjnHp977nXuf5gc+YSbl+YY+ZyYZyYTioQC8fFiTmBY6WFPoJmemyGBkZLhwrxUYUzOTBrK2ZjM5hwpeJgiHsGgDDEJzUv7zEwQj8loEd1gWAneT5fJ1zTzafj/5EUi8KahJ4UvUYg9y9NrygUhxRATE3gBswi2WvyZvzfIHzLuyg8FU8ZxSIR5ef9wZs5RCJsqDehHZYppVAENUN8hVuDaruNYlnPRsf1z17cd7CJiWbBglaFKFKqBqBUF5EkRgQleslPjMCQI3wm+WD4xhSPI+Jqhp4j9C6tfWPo5SgB7QLK55V8vZyUbDqaSBeRurpgU2UiGM5uUPJ6J2wy/5pNQFHNV8AkjcQTrkbmGrEHkiOhoKh+HxYYfmEijyye5DBBf/kNKhcyPFYk04ZRxoN7LuIlkHKboh4Oru+G199f78dXvg6E3HIzGw5ur8eDafE7j8r7HesUMYY7Fy8J5XorgAyNcH+BSKTn1URCyuXofKJYUknw+W8n8SgrMUnJqUg+KqWhd6gUJm7RuWa1qD0o7FopXKPoWeRMiSAir4a+xZbk4XfLvfyQTIGQPdic3o9u78eDTH+MvdfHvrPTzc4QwQS1K92lJ6WWSGqJQDXyVidik+XxkG9F3LOt/kn1ubq9V/SMSKvKU9BDGXoklOHdYWIcoMeHXq/1gnE0mkChMzGMVvZgGWWz1XHhZ/mEsYAlveUL1JEiJXDL6kUWA7x4yeUS+x9kxvANbowV5eUT0Y77BMBaGFEYQh8CaMuDgjWIzI4WtxUJvZmiSUw8LcxKoklro56j87xOLIu3sq2DasKQP1MHwRRlRYdv7YHg4pD/UjySpxLNv5ts2pT6hjtXTeW9brk9tq2d1EcWuZQVOKfPrYFpRqopgjuIAu+V/lEqVb3H6VYpz8FY5V7aScrKeBwUJWiK5zVwdBpp9IGiOhlaxS3cnv1zKMhu+XlfnptAO3F0gnCB4AxcxbtM9bOGPlMtHcOL9vZHKkExCGQtcNSW9hcHgd+2J47iij4Jvm1GsnjB+yQ/111NzyNWhFLJGYnEAb3Sp7fdJh1hgiS64od/t9/0AOZT2znvEsSveuILRiO1NeOILx5406abNHxuFnDTpfwdn3ANgzSV3Bri/P+bCbHTHbO5t+ODjlAgPoIYe105Xs8MJZ5gUc4fN9trWySq/9814etEPunavF/TgDgQZTzvER3bH6aJ+79y96FYyvgZlE0zVwMxPuRlFiygF0uIGn7Op0/o4cEzZRkSp7HPQnjU8fR1l+5XKpz4hI/UXGRqaXeNm9aAxIlAM06vysWq6VNNaNQckv8H4GhLdGd5K8a4B3REvYgJuCtsQ14Ls1HqPiqKS9UPY+3ZGOhfdPnWb/Yj2m/xoBaYd5sn3IltKIWkVVVNTsm1iJo353dpFvCK3KjIptxcb+p9DkWIfnBTneKS4e/dcRS62XklfA/YN1bu0CTlY0ZOCeJI22jajRv6xkmDDXxhqSoBbDl027GxoGEesK1n3XKt6MGzkzc/RCpo+kyop19KACSP8KbQcp6pVdHPYuzXBPdTtui2ddr96t24C9ALek69xO0skaVLcxkK327rVNRtLXSmh1hWxZRE7aNTNlWy/qBtr2UtR71+lNn0ZaEBxovXn4T9XIEcmNiAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=be44b28fb0b453107f44c163a452cf03^sys_idNOT INb4d5b64fb0b453107f44c163a452cfcf,ba950fcfb03853107f44c163a452cfd4,5c72c747b0f453107f44c163a452cf7a,55afb09a754513107f440ff734b1bad3,cbb14fc7b03853107f44c163a452cfcd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:06:43</sys_created_on>
+        <sys_id>b4d5b64fb0b453107f44c163a452cfcf</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:17:46</sys_updated_on>
+        <ui_id>082d6a76-fe10-4308-85bb-c0a11e3c4869</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWbW/aMBD+K8ifI2QKpR3fJqpKk9oitVW/dJPlJA5YM0lmO7wU9b/v/JKEQcpgS6VO+wS5O/uee+4e288bxGM0QjgZYEx755cXGPf7GA+H/Yj2wrA/jEIcnn9CAUrpnEGkyqQmep0zMC2oKCobVRGYYq5yQddP3kM7Ouu8gD2acRFLlqLR87cA5VTCbppJNNrsuI6FI2jIBIQ+QO7Oo8PTANH+jCBHxqPy+8YvHZfGTMYGSj9AbKVZGjPAkFChWIDmNI2pzuS6skhG40kqasOMpxp2QyZ4pfgL5OufmbiEQVURc77qk3iKnDm5opo+aFlEupA+1IFVwMemKrMisoFzDx+/BnX8i4mnu/Ex217QewW+Y5bQQujxn+XsnZrzzOR0BU5yzTPoOuqbvtBQlOVnopind66XqEL41DBsznP1xswVCshmuWmo6ZBvV/Iwy5b3ZTeueWpxeafIIiqqL6q15GGhDS8blMQk4UzEhKeCpyYTtM2MDxNsDhnInOY5T6ckl9mC212hlnl3KuCjm4hsabjg07RLI1N5FwaLdq/BfmXNT1Ryw8ItbAOLA5NwBkt9PqIiyXNNljyeMl1nL6PiTC+p+N7k9xNHykbZ8tBrgNRajQVVqiYbxpT8KAwHjnrPHrGNskssis9QwYJ5oswMWNlGFwdle74jUdforXlhKxYVhhripmXvONkPOO1cOQJgydHEJOiE67cw+4PFTYSN+PVwuTaOzp1zlMPf2gFzids5YJoOgH2BnqTPfeGZQfwL3b2jvJr0fLosHDe/0cbg4JU27NVzBk0mkimgVG1po4fxvh6c8TQNHAGk1MAtXXXuKySN8LwMYELZ1LK6rYEvldULYNCaAAYfVwDQFPzm5dQLnLflu+l9NNL+DXF5+GGH6zGLsjTmBuO2CKjd9GsBi2N/ve0+OPcjTpPHEQhLeYy3ITbBLh+fu7abpg3KF1WLEsEfVyT/yC3xTpfB4SEbhPU8ue1qBayISiMyk5AszKiMCS7/maI1m0NPdYMuJlVQ57EOalMaFnUpjUcPe6cKLwj72fRosst2Hk34/3w0fcwbAQBxARNCXAtVVkhL5YJEolDWIWmq3F4t3h/ffgKYU0XEqRAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b4d5b64fb0b453107f44c163a452cfcf"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 14:15:40</sys_created_on>
+        <sys_id>ba950fcfb03853107f44c163a452cfd4</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:17:46</sys_updated_on>
+        <ui_id>0577eee0-f30a-460b-b9d0-214f24a2391c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPbeU0pSt9m9ohTWIgAeJlA8uxb1trrp3ZTqGr+t93nbgfKwyBxMOY1qfmfuWc63OcryuiJBkS2pU0O8n6Is/yvEtpd9DLin5eZF2ZcwAgLWL4HLBywXUFHp/rPxgI3H/3bAoGHA8gv1WU5jK4Cu6CDVyzOt9EVys66Mo+/9BvTyCj7V5OB+3BcVG0BeVZBrnoDfonnZGtTFiv74Sdlxpw5v4MemcX4GQFvwcdcKkMeM9KcAJM4FPYNpjCcofpKfOBhyo1KcNKZ6cOm5COVL7UfHnzb7ESM6WlA0OGX29bpOQODzGAI8PVQeqlKtC8AI2lpwq09E/IIizLen+ALHFzrJFJEz9LzdcpeXSTktbJCCqjtEXgIYCRgHgmXHtokTk3kgfrlmQYD6BF4lYujF5uK2bKBBxLYu2DVz8RQNan9S9WTwBpCmgqto8snXgTnox54Fc4X4TKpVIxs0ogqXpBEia80mG0H2sKLsqgrGlaAi/0ptvqam7Om/WQ7YCNwDBSeQQBZWQb8TfkJlcze3+5AXmqTL2ZRFRbwfX2iYfgVFGFCGdFQMMc57A5L8soClTBQtXNCGXemWp86Ey0vcd3ejU1HS4i7g7ulndOMT6uwzfcqUjiC47B5nWL+KUfae79jgrukP2oIpKGWKLA6i3UK2C1LGKzcKoMH/FVC0jA16106fTgWbllO3U5ECiRvUtntRqhCqKJso6oHO4KrfXYxa92wAsgbRxwucF0iDE5QFpR1Qei5IH8xylz9Hm8r/23kn7vv+j/YtEXx88pTJzsBLU3cyf8B+aNYDPH0vXPKIuXqV0CsN0X4bETPqWio4v9oteZ4wXQN+a4riXxNJXNF+Iwdrbfe3TeJJI7jt/MHYP35I5E493b40+muP0FKFj0G4AKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ba950fcfb03853107f44c163a452cfd4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>40d0e4ee-9b3b-41e4-981e-05f53e2762ce</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 14:01:50</sys_created_on>
+        <sys_id>5c72c747b0f453107f44c163a452cf7a</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:17:46</sys_updated_on>
+        <ui_id>e9d95e93-6e1b-412b-85c8-af90ce852f80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WbU/bMBD+K8if2yhu06z02wTiEwNpIL6w1XLsa2vNTYLtFLqK/76z80JgoK0wTUKiUiX7fPf43p5zrndESTIjqYT48JCmYkzH41Ecj6YJzdJxRkdyzIFmZEByvgbU3HBdgcV9WKDArgrjmAQrjCqdKvJvVRyP5W6X0MlIQiKGiYiTYZJ+SoacyukwG00mkyyhkKVxpBysI/yXmjtg/o77+/mbwHrGCOWRiy1Ai3NkAC+SjEaiMgZyhzqO2x9MoHhZmO0rvO+bIxy3Vi3zNWKzpSmqcn/Epwg+JRUwiXe0YCmk+JumQ6AyQ8RJOswElUM6odMpzWKxgCQSXItKh3hbe4Ra8xxX6Cvznu/v3WN77xvfMsow6U7hja+o2CP7XtEYF76MzMBNpQzI/aFfQupfonLrTBXO7Rtu6MP4LsDVpikXymFebMBgFWrJgmsLc+u6itI5ti3HWnkvNWygyWOMTJPKIj22Vx+E+yDcB+H+A+HESmmJvUpm198HpOQGWeLAkNnuydHfvp2aZ6BR9USBlvaZx9RtS7/veFk/rrX8tDG+bA4PrprDwkjvFB0QuHOQS0BvQpwD0rUMmflcDAiyUJ7nettprFTuEJR43TurfuL1NI3Dz2svAIMUUGt0W9aMolq8OOaOX4QaVKZRFatCCQwppEfCglfaHfVltcJ5GBe1ieOZbq0LXa3zszo5pANoJx9KKotOQOmj9f7XwS0uVsXt19bJE5WHvDSB6gLL3O24c0ZllfPu7AhoCKRf87JU+ZKVptioYIyurKOlxk200MWtH7c4IaK6q5FAjkcnKD8O4itulA/iC8Kg8f2A2K090jhVHkLBHLKbyntSB9aEwEIWQgrCMA7GYZx+Dv3cOH4/aD/UKMSTF5sNkofe6mE+fKzdMZsLtjJ4bVZwI1ncrnz4frz8/t6cdwoHl7XCnvz4s8stPy5DKzwfQkuRp7LTvu3BWX3QUCP+V9SYvidSNGG8e1a8xIXvvwBdfVTCtgwAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5c72c747b0f453107f44c163a452cf7a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:50:38</sys_created_on>
+        <sys_id>55afb09a754513107f440ff734b1bad3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:17:46</sys_updated_on>
+        <ui_id>ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPgBIIlPVtalVpUluktupL11mObcCqsTPb4aOI/77rOAkR0A4kqrXaG7kfvuden2Obp1XAaXAeDEZxGOKoNzgLw243DPv9LsFRknT7JAmTOAmagcRTBpEWJ4LB5wyLzH0vkJEETTRSMlFYUxSWv7gcI4vNCwRTblKBl49FzrAKaDz4ADLhgmomg/On52aQYg3FLNPB+WrLdShagRMmIPShgLuF3i7T6hPlPm+7rqc1br1DaeqghM2ALSyTlAGGERaGNYMplhRbpZeVRTNMh1JsDBMuLawYuOCF4a9QdxC6uBGDrgjzvuoTFbPy5tEltvje6ozYTBehZKI4YcbPg7IRzoS9qNt8wDC1XEmf4tv22UpkU3nrxxFUC5RbA5bMAAiWukYd8qKN0f1Eze9KlFdc5jMpnEIRLKovbK3mSWYdnlXABJvCQmiK09RRItVqxvNkwDJtjwV8tEdCzaGo4WPZxsQBb8NccfsK7Je5+RFr7rq4gWUgGQBxAQxBfguNynQ+yhkiIjO5Q2Np/FrBuhmYpbkQ2JhN5zBy9DtzuP0cio6RH5pLIZqn9jssMWNFc+vmQYLphRvKESUpdyhMTTVsmgq1ZOxnBul0tboA2lhGUdQmmYYJ2/X6l5kobd1QchiwQBkcR70OZTFpxSSMW3H/LG7hiA5aSafX6yVxxJJ+2OaWTdvW1YGFc4qv17tK/Gc4Tin4fNql4C/q4963BYX0d2zX+xYopB+dTPrQx1cSPxT/fNo/Xs1+BH+RNDl7l2S9DZ+ME4SfZU3Tu+o6mucHQCh5PnTMbCTLt1AVNB9xJui+G+7KObZuuM7/ecN9SpIDIIr87nEpuMyfKwD0o9gfvn/EftviWU6vDfdzGzZkVwO4YVXj9WglHACnVMI91G48eDx7IJbnfU6Z7bO+NBYC6J5MAN3OaQSwqtqsBrln5uUL1e1mGf/q4vF2vLvGa/faep/AjqoZHVuzs94VcPcoBdfJ5j2Xb3DuxE/ZNxTZ/MgjYAKpRT3k9YvmnI6Z3VQvo6iycyxe9vkLxqFyo/L2PuBZHL8r2360kSgoBWlmYPPq7+Jo9wCJjj47DgBRzuEGLxp3FYq90IrzAyTOxvmm1A+QH5W1YHd8wpfip71CI3jEvim+qOm9X+Jv5OkU8PwHChWkgUsRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=55afb09a754513107f440ff734b1bad3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Onboarding Due Date">ef6107c7b03853107f44c163a452cf86</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>ef6107c7b03853107f44c163a452cf86</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:58:45</sys_created_on>
+        <sys_id>cbb14fc7b03853107f44c163a452cfcd</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:17:46</sys_updated_on>
+        <ui_id>6e666686-e1db-4c56-bc1d-151881b0cfe4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VTy27bMBD8lYBnS5BsSnZ8K2wESNE2QNPmEgQCRa5sFhSl8JFENfzvXVqK7aQukEPaS2/ScB+zszu3GyIFmRM2zdNkyqdlMpllE/ysKOVpPmE0G/PqPCcjolkNGPmjkVrqVSGYA0QfmPIB3mwWBhASRRpzbwxoFx+HbrcYLKRtFetuhhxE+FoqgcFkfns3Ii0z2MSBIfPNq6e3slSsBIWhH/veZ8ue5mnyrmsDulJSwDH2aSgyJDdGBErpiMCTAy0AuVRMWRiRmmnMa0xH5s54BFAEcaVVt49YS+36WWv2ZOVPbEiTEFcBDscHHfa/xaBRD1fIgF1jZe682UvWSA62l0VAxbxyi2OsD7hqnWx0n+JYqZ6zG+Vr/aWXg+wLHK3EWyQBbZgzMB/GqK7XzePXZ5YXUu8kGR5Vw5na/zHnjCy9C3w2xMtvJ1Tu0Vc6g4IaexY1a9uwpdY0D3LXB2nX8a5AXKnmEflZudIx42HGGGuy+ALx5Q6+YUaGgT9jGUwOzb5ree/hMtwQFZxm0xmPaELPIyrGPConICKandMMoTIDRrYjYju7UMzag1S4o+Leh0F74QaJil7lkMKNbN0HJPUAgxrb0dsMxg83KnxQqbNFU1UW3AuP0TQbC6BInic0ovmURiwVs6gcZ1lW0hTKPImlgzp+VeWU/ZL39h8/8t/SA3qvs2dXz1P8cbzBhegTWO32dWzByz06uHD8H7gwOUDL33f2twx6WMBLdx5W8E8MmsE4T3OWR2lepRGluYhKPLaIV3jd6WyWTZPyHQ169wup3lWzAwcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cbb14fc7b03853107f44c163a452cfcd"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=be44b28fb0b453107f44c163a452cf03^sys_idNOT IN58c6b2c3b0f453107f44c163a452cfea,b920c1da754513107f440ff734b1ba3e,74838213f97013107f44c5779efe20ab,93b50617f97013107f44c5779efe2042"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d8c6b2c3b0f453107f44c163a452cfe9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:10:47</sys_created_on>
+        <sys_id>58c6b2c3b0f453107f44c163a452cfea</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:55:59</sys_updated_on>
+        <ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51SwW7bMAz9F50TQ7Yzz8mtwFCgh65AV/QyFAYt0YlQWdIkOaln5N9HxU429LiTzUfy8T2RE7NDdEMML/YuBLU3bPfzbcWUSRj9T8xAj2zHVMQ+sBU7gh5SPE28LmQFX6t1hzlfb0per+svbbsWHPIcS7Gpq232jMJ6Gc5napUqOA3j6/8ziIPS0uMi0oEnbRE9202fUnF02GhoUdOghYH6laQw38pum/OtKIuqLDgv6k3eVmWbF7IElBXVXTsfFtOf3iCxU+hvvPRJKgq+YvgR0UikQR3ogCvWg5EQrR/ZLvqBAI8gn4webxUHZSLRsVT7EdRv4s45T4UdkiOBc/IWNstDzrA4WCXwyUVlzYxEaPXSI6weevN9lp9WgB0MOl5XQMgQiA9d0pxULJK6Hwd7er4OvFfm4m9JaitA3yKI0at2iBjSGlBjT0RND84ps2+ct0d1aSYtfbbXFGSdticams4tA5GEZ/REkN0T/u0Cv4JXycUj0VDz+eK++TWkubOPRXEzm6aCILxy8Y7ojriIO7+le52ZwnwYEoUKNPAlYQ/XK0+JkZasxL/Qyfr3JPUvdv4Diip0Zi8DAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">67d0891e754513107f440ff734b1ba91</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:52:52</sys_created_on>
+        <sys_id>b920c1da754513107f440ff734b1ba3e</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:55:59</sys_updated_on>
+        <ui_id>40d0e4ee-9b3b-41e4-981e-05f53e2762ce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HOiaHEsdvkVnQrMGBrgDXoZS0MWpITobLkSXI+FuS/j7KdNFhTLCh23M16pMj3nkh4R0ztq9q7ublxTi40mf547hOpA4bfOyI5mZKCQjGcsCGLR2k8onR0PR7maZwPRzwGATHpEw2lwExmNJdeGp01QJ+sQNUhcG96nzfSeakXvZnODVgePufgXjCLS1cp2D5elMyWUnErOq4VWOzkhSXT3R8hv61EpiAXCms+eIs18Pqlig4Xbw+Sel8b5H2toR/i7tDJWB5oDWmfiI0XmgtsXYByok9K0By8sdsjYgXwmVavwFJqj+VISN44+Qtrj5IkJBYCNTLRBo/HrHOxhdnSSCZmVSDYIh5y1d1hRtWlvm91BP9FAbXyB/8RqR3WE1UgHVh0lIqHpVl/PzS8k7oR2AWVYaCOJ/BoQ1574cLDCCVKLJSVUFVoTlZZs5LNZeRSRguFh6hQZo1NwxxGwALxCD2C6A7xTw38CFYGFd+wDF5uaebgJMuamcVy3qKEfWNL9rMOhFqBnZSsdQMTHLOy8jfYZyU61vt+N/ATSIpkSJPz4zFOzwzByazvdsCv88lVygbFuJgMxixngzxl8SCJ+RUdMwEiLaJbU2u/3z/VlMacvt2Cj5b5F/txgQFv9uO8Ke8sxegvSxGe8cKdoJT+X4rTpZAua4e709Y0//BOPIfBbju4dm64YNIhkXnAvhz+FSGwxQGQ7BRaG/sSJLxi+9/QNhymdQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3d8c0253f9b013107f44c5779efe20d1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:05:22</sys_created_on>
+        <sys_id>74838213f97013107f44c5779efe20ab</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:55:59</sys_updated_on>
+        <ui_id>d9308558-a3c0-48cb-bce8-ab0defbc58dc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPjpHt2EvzFjoKg62FNfRlK+ZakhMxWfIsOWkW8t93ZdlpWFNWyh73Zp37dc69Bx8C3dmms2all8aItQoW3x7DQCiH4fchUFDzYBFQrZiwQquiB8JgC7JzgVs9WVIrtnyy4nUjwXIzWW5BSCily2PCILp/eGM63QjJWj7waKDFaZa3weLwR8juG15gFZfY9d62Qq2xXDB8VQSq+IrGNE3yNCEkmc/iMk/LOGEpcEgxbyy8HmVNPvdI+KpeNw9xM07SLXO0YhIG/MlyxTiOrkAaHgY1KAZWt/sT0nJgd0o+AxuhLLYLXPKTEb+wd5JlLrHiqJFyHzw9i2GPHqYbLSi/axxBj9h+fz6oZVerW6/DXYBX0Ek7XgCRzmA/3jjSjsVAqbrf6N3XceCNUL3AISg1BXl6gcU1lB0ezx2GS15jo6KGpsHlFE2rt6IvRi51tJb4iCqpdzjUeSwC6ohHuCOIbhD/2MMP0Aqn4gu2wWJPswQjaNH7EdvZFiUc+7UUPztHyAscpBR+G5hgaCsa6502sD6GL8185uPDgcwTlsOHfFrxmExnKZlP51lZTimBOOYpnc3zq+had8oej987QlJGXvr7vW3+he+vIKuymGSXfT/LL/n+guNfN3vyF7O787zR64SQ/2Y/N7swhTftoK0f/m6vPzpj+wnG+4ZxKgwSWTns0/h/d4E9GkDQc2in2x9OwjN2/A01TeR7KQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7d8c0253f9b013107f44c5779efe20d3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>d9308558-a3c0-48cb-bce8-ab0defbc58dc</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:15:06</sys_created_on>
+        <sys_id>93b50617f97013107f44c5779efe2042</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:55:59</sys_updated_on>
+        <ui_id>93249d12-eada-444a-b41b-016d4dcdd2a4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=be44b28fb0b453107f44c163a452cf03"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_be44b28fb0b453107f44c163a452cf03</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:01:24</sys_created_on>
+        <sys_id>7e94f2cfb0b453107f44c163a452cf4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 13:01:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_be44b28fb0b453107f44c163a452cf03</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 13:01:23</sys_created_on>
+        <sys_id>f294f2cfb0b453107f44c163a452cf34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 13:01:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_be44b28fb0b453107f44c163a452cf03"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_be44b28fb0b453107f44c163a452cf03"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automatically generate onboarding tasks from applicable active templates when a new employee onboarding record is created.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>generate_employee_onboarding_tasks</internal_name>
+        <label_cache>[{"name":"082d6a76-fe10-4308-85bb-c0a11e3c4869.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"d9308558-a3c0-48cb-bce8-ab0defbc58dc":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.day_1_critical","label":"4 - For Each➛Onboarding Template Record➛Day 1 Critical","reference":"","reference_display":"Day 1 Critical","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"day_1_critical","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["day_1_critical"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.mandatory_task","label":"4 - For Each➛Onboarding Template Record➛Mandatory Task","reference":"","reference_display":"Mandatory Task","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"mandatory_task","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["mandatory_task"]}},{"name":"Created_1.current.joining_date","label":"Trigger - Record Created➛Employee Onboarding Record➛Joining Date","reference":"","reference_display":"Joining Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_hr_onboard_0_employee_onboarding","column_name":"joining_date","choices":[{"order":0.0}],"usedInstances":{"6e666686-e1db-4c56-bc1d-151881b0cfe4":["joining_date"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.task_category","label":"4 - For Each➛Onboarding Template Record➛Task Category","reference":"","reference_display":"Task Category","type":"choice","base_type":"choice","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"task_category","choices":[{"label":"-- None --","reference":false,"sequence":-1.0,"used":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"reference":false,"sequence":100.0,"used":false,"label":"Document Verification","image":"","rawLabel":"Document Verification","selected":false,"missing":false,"value":"document_verification","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Document Verification"}}},{"reference":false,"sequence":200.0,"used":false,"label":"Background Verification","image":"","rawLabel":"Background Verification","selected":false,"missing":false,"value":"background_verification","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Background Verification"}}},{"reference":false,"sequence":300.0,"used":false,"label":"IT Provisioning","image":"","rawLabel":"IT Provisioning","selected":false,"missing":false,"value":"it_provisioning","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"IT Provisioning"}}},{"reference":false,"sequence":400.0,"used":false,"label":"Payroll","image":"","rawLabel":"Payroll","selected":false,"missing":false,"value":"payroll","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Payroll"}}},{"reference":false,"sequence":500.0,"used":false,"label":"Facilities","image":"","rawLabel":"Facilities","selected":false,"missing":false,"value":"facilities","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Facilities"}}},{"reference":false,"sequence":600.0,"used":false,"label":"Induction","image":"","rawLabel":"Induction","selected":false,"missing":false,"value":"induction","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Induction"}}},{"reference":false,"sequence":700.0,"used":false,"label":"Training","image":"","rawLabel":"Training","selected":false,"missing":false,"value":"training","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Training"}}},{"reference":false,"sequence":800.0,"used":false,"label":"Compliance","image":"","rawLabel":"Compliance","selected":false,"missing":false,"value":"compliance","parameters":{"name":"x_snc_hr_onboard_0_onboarding_task","dependent_values":[""],"dependent_values_map":{"":"Compliance"}}}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["task_category"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item","label":"4 - For Each➛Onboarding Template Record","reference":"x_snc_hr_onboard_0_onboarding_template","reference_display":"Onboarding Template","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.employee_action_required","label":"4 - For Each➛Onboarding Template Record➛Employee Action Required","reference":"","reference_display":"Employee Action Required","type":"boolean","base_type":"boolean","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"employee_action_required","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee_action_required"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Employee Onboarding Record","reference":"x_snc_hr_onboard_0_employee_onboarding","reference_display":"Employee Onboarding","type":"reference","base_type":"reference","usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee"],"0577eee0-f30a-460b-b9d0-214f24a2391c":["record"],"fb87b435-bfe6-48fb-9d0f-ffdc145d272a":[null],"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f":[null]},"attributes":{}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.employee_instructions","label":"4 - For Each➛Onboarding Template Record➛Employee Instructions","reference":"","reference_display":"Employee Instructions","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"employee_instructions","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["employee_instructions"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.description","label":"4 - For Each➛Onboarding Template Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"description","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["description"]}},{"name":"082d6a76-fe10-4308-85bb-c0a11e3c4869.Records","label":"1 - Look Up Records➛Onboarding Template Records","reference":"x_snc_hr_onboard_0_onboarding_template","reference_display":"Onboarding Template","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6e666686-e1db-4c56-bc1d-151881b0cfe4.calculated_due_date","label":"5 - Calculate Onboarding Due Date➛Calculated Due Date","reference_display":"Calculated Due Date","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"uiType":"glide_date_time","uiTypeLabel":"Date/Time","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"339223cb-dad1-4467-890d-2ccdefdc3279"}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.assignment_group","label":"4 - For Each➛Onboarding Template Record➛Assignment Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"assignment_group","choices":[{"order":0.0}],"usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["assignment_group"]}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.due_days_offset","label":"4 - For Each➛Onboarding Template Record➛Due Days Offset","reference":"","reference_display":"Due Days Offset","type":"integer","base_type":"integer","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"due_days_offset","choices":[{"order":0.0}],"usedInstances":{}},{"name":"4152de4c-4c04-4674-a1d8-b2555b41eb60.item.template_name","label":"4 - For Each➛Onboarding Template Record➛Template Name","reference":"","reference_display":"Template Name","type":"string","base_type":"string","parent_table_name":"x_snc_hr_onboard_0_onboarding_template","column_name":"template_name","usedInstances":{"e9d95e93-6e1b-412b-85c8-af90ce852f80":["short_description"],"fb87b435-bfe6-48fb-9d0f-ffdc145d272a":[null],"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f":[null]}},{"name":"ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f.Count","label":"6 - Look Up Records➛Count","type":"integer","base_type":"integer","usedInstances":{"40d0e4ee-9b3b-41e4-981e-05f53e2762ce":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Generate Employee Onboarding Tasks</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Generate Employee Onboarding Tasks">be44b28fb0b453107f44c163a452cf03</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4a8c4253f9b013107f44c5779efe204c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4a8c4253f9b013107f44c5779efe204c^sys_idNOT IN868c4253f9b013107f44c5779efe204d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4a8c4253f9b013107f44c5779efe204c</id>
+        <name>Generate Employee Onboarding Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:47</sys_created_on>
+        <sys_id>868c4253f9b013107f44c5779efe204d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=868c4253f9b013107f44c5779efe204d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4a8c4253f9b013107f44c5779efe204c^sys_idNOT IN568c4253f9b013107f44c5779efe2065,ce8c4253f9b013107f44c5779efe204e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</model>
+        <model_id>4a8c4253f9b013107f44c5779efe204c</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4a8c4253f9b013107f44c5779efe204c</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>568c4253f9b013107f44c5779efe2065</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=568c4253f9b013107f44c5779efe2065"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</model>
+        <model_id>4a8c4253f9b013107f44c5779efe204c</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4a8c4253f9b013107f44c5779efe204c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:47</sys_created_on>
+        <sys_id>ce8c4253f9b013107f44c5779efe204e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ce8c4253f9b013107f44c5779efe204e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4a8c4253f9b013107f44c5779efe204c^sys_idNOT IN1a8c4253f9b013107f44c5779efe208a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>1a8c4253f9b013107f44c5779efe208a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:01</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYa2/iOBT9K1E+7UodKQ8opd9mW0ZbaaZdAbOrUacbObEN3jE2kzhp2VH/+17nASEPCgVm6SeEndjnHp977nXuf5gc+YSbl+YY+ZyYZyYTioQC8fFiTmBY6WFPoJmemyGBkZLhwrxUYUzOTBrK2ZjM5hwpeJgiHsGgDDEJzUv7zEwQj8loEd1gWAneT5fJ1zTzafj/5EUi8KahJ4UvUYg9y9NrygUhxRATE3gBswi2WvyZvzfIHzLuyg8FU8ZxSIR5ef9wZs5RCJsqDehHZYppVAENUN8hVuDaruNYlnPRsf1z17cd7CJiWbBglaFKFKqBqBUF5EkRgQleslPjMCQI3wm+WD4xhSPI+Jqhp4j9C6tfWPo5SgB7QLK55V8vZyUbDqaSBeRurpgU2UiGM5uUPJ6J2wy/5pNQFHNV8AkjcQTrkbmGrEHkiOhoKh+HxYYfmEijyye5DBBf/kNKhcyPFYk04ZRxoN7LuIlkHKboh4Oru+G199f78dXvg6E3HIzGw5ur8eDafE7j8r7HesUMYY7Fy8J5XorgAyNcH+BSKTn1URCyuXofKJYUknw+W8n8SgrMUnJqUg+KqWhd6gUJm7RuWa1qD0o7FopXKPoWeRMiSAir4a+xZbk4XfLvfyQTIGQPdic3o9u78eDTH+MvdfHvrPTzc4QwQS1K92lJ6WWSGqJQDXyVidik+XxkG9F3LOt/kn1ubq9V/SMSKvKU9BDGXoklOHdYWIcoMeHXq/1gnE0mkChMzGMVvZgGWWz1XHhZ/mEsYAlveUL1JEiJXDL6kUWA7x4yeUS+x9kxvANbowV5eUT0Y77BMBaGFEYQh8CaMuDgjWIzI4WtxUJvZmiSUw8LcxKoklro56j87xOLIu3sq2DasKQP1MHwRRlRYdv7YHg4pD/UjySpxLNv5ts2pT6hjtXTeW9brk9tq2d1EcWuZQVOKfPrYFpRqopgjuIAu+V/lEqVb3H6VYpz8FY5V7aScrKeBwUJWiK5zVwdBpp9IGiOhlaxS3cnv1zKMhu+XlfnptAO3F0gnCB4AxcxbtM9bOGPlMtHcOL9vZHKkExCGQtcNSW9hcHgd+2J47iij4Jvm1GsnjB+yQ/111NzyNWhFLJGYnEAb3Sp7fdJh1hgiS64od/t9/0AOZT2znvEsSveuILRiO1NeOILx5406abNHxuFnDTpfwdn3ANgzSV3Bri/P+bCbHTHbO5t+ODjlAgPoIYe105Xs8MJZ5gUc4fN9trWySq/9814etEPunavF/TgDgQZTzvER3bH6aJ+79y96FYyvgZlE0zVwMxPuRlFiygF0uIGn7Op0/o4cEzZRkSp7HPQnjU8fR1l+5XKpz4hI/UXGRqaXeNm9aAxIlAM06vysWq6VNNaNQckv8H4GhLdGd5K8a4B3REvYgJuCtsQ14Ls1HqPiqKS9UPY+3ZGOhfdPnWb/Yj2m/xoBaYd5sn3IltKIWkVVVNTsm1iJo353dpFvCK3KjIptxcb+p9DkWIfnBTneKS4e/dcRS62XklfA/YN1bu0CTlY0ZOCeJI22jajRv6xkmDDXxhqSoBbDl027GxoGEesK1n3XKt6MGzkzc/RCpo+kyop19KACSP8KbQcp6pVdHPYuzXBPdTtui2ddr96t24C9ALek69xO0skaVLcxkK327rVNRtLXSmh1hWxZRE7aNTNlWy/qBtr2UtR71+lNn0ZaEBxovXn4T9XIEcmNiAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4a8c4253f9b013107f44c5779efe204c^sys_idNOT INd68c4253f9b013107f44c5779efe2086,d68c4253f9b013107f44c5779efe2087,c0e0c91e754513107f440ff734b1ba52,568c4253f9b013107f44c5779efe2088,d28c4253f9b013107f44c5779efe2089"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>d68c4253f9b013107f44c5779efe2086</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:48</sys_updated_on>
+        <ui_id>082d6a76-fe10-4308-85bb-c0a11e3c4869</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWbW/aMBD+K8ifI2QKpR3fJqpKk9oitVW/dJPlJA5YM0lmO7wU9b/v/JKEQcpgS6VO+wS5O/uee+4e288bxGM0QjgZYEx755cXGPf7GA+H/Yj2wrA/jEIcnn9CAUrpnEGkyqQmep0zMC2oKCobVRGYYq5yQddP3kM7Ouu8gD2acRFLlqLR87cA5VTCbppJNNrsuI6FI2jIBIQ+QO7Oo8PTANH+jCBHxqPy+8YvHZfGTMYGSj9AbKVZGjPAkFChWIDmNI2pzuS6skhG40kqasOMpxp2QyZ4pfgL5OufmbiEQVURc77qk3iKnDm5opo+aFlEupA+1IFVwMemKrMisoFzDx+/BnX8i4mnu/Ex217QewW+Y5bQQujxn+XsnZrzzOR0BU5yzTPoOuqbvtBQlOVnopind66XqEL41DBsznP1xswVCshmuWmo6ZBvV/Iwy5b3ZTeueWpxeafIIiqqL6q15GGhDS8blMQk4UzEhKeCpyYTtM2MDxNsDhnInOY5T6ckl9mC212hlnl3KuCjm4hsabjg07RLI1N5FwaLdq/BfmXNT1Ryw8ItbAOLA5NwBkt9PqIiyXNNljyeMl1nL6PiTC+p+N7k9xNHykbZ8tBrgNRajQVVqiYbxpT8KAwHjnrPHrGNskssis9QwYJ5oswMWNlGFwdle74jUdforXlhKxYVhhripmXvONkPOO1cOQJgydHEJOiE67cw+4PFTYSN+PVwuTaOzp1zlMPf2gFzids5YJoOgH2BnqTPfeGZQfwL3b2jvJr0fLosHDe/0cbg4JU27NVzBk0mkimgVG1po4fxvh6c8TQNHAGk1MAtXXXuKySN8LwMYELZ1LK6rYEvldULYNCaAAYfVwDQFPzm5dQLnLflu+l9NNL+DXF5+GGH6zGLsjTmBuO2CKjd9GsBi2N/ve0+OPcjTpPHEQhLeYy3ITbBLh+fu7abpg3KF1WLEsEfVyT/yC3xTpfB4SEbhPU8ue1qBayISiMyk5AszKiMCS7/maI1m0NPdYMuJlVQ57EOalMaFnUpjUcPe6cKLwj72fRosst2Hk34/3w0fcwbAQBxARNCXAtVVkhL5YJEolDWIWmq3F4t3h/ffgKYU0XEqRAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d68c4253f9b013107f44c5779efe2086"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Onboarding Due Date">ef6107c7b03853107f44c163a452cf86</action_type>
+        <action_type_parent display_value="Calculate Onboarding Due Date">86393ac7b0f453107f44c163a452cfcf</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>ef6107c7b03853107f44c163a452cf86</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>d68c4253f9b013107f44c5779efe2087</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:48</sys_updated_on>
+        <ui_id>6e666686-e1db-4c56-bc1d-151881b0cfe4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VTy27bMBD8lYBnS5BsSnZ8K2wESNE2QNPmEgQCRa5sFhSl8JFENfzvXVqK7aQukEPaS2/ScB+zszu3GyIFmRM2zdNkyqdlMpllE/ysKOVpPmE0G/PqPCcjolkNGPmjkVrqVSGYA0QfmPIB3mwWBhASRRpzbwxoFx+HbrcYLKRtFetuhhxE+FoqgcFkfns3Ii0z2MSBIfPNq6e3slSsBIWhH/veZ8ue5mnyrmsDulJSwDH2aSgyJDdGBErpiMCTAy0AuVRMWRiRmmnMa0xH5s54BFAEcaVVt49YS+36WWv2ZOVPbEiTEFcBDscHHfa/xaBRD1fIgF1jZe682UvWSA62l0VAxbxyi2OsD7hqnWx0n+JYqZ6zG+Vr/aWXg+wLHK3EWyQBbZgzMB/GqK7XzePXZ5YXUu8kGR5Vw5na/zHnjCy9C3w2xMtvJ1Tu0Vc6g4IaexY1a9uwpdY0D3LXB2nX8a5AXKnmEflZudIx42HGGGuy+ALx5Q6+YUaGgT9jGUwOzb5ree/hMtwQFZxm0xmPaELPIyrGPConICKandMMoTIDRrYjYju7UMzag1S4o+Leh0F74QaJil7lkMKNbN0HJPUAgxrb0dsMxg83KnxQqbNFU1UW3AuP0TQbC6BInic0ovmURiwVs6gcZ1lW0hTKPImlgzp+VeWU/ZL39h8/8t/SA3qvs2dXz1P8cbzBhegTWO32dWzByz06uHD8H7gwOUDL33f2twx6WMBLdx5W8E8MmsE4T3OWR2lepRGluYhKPLaIV3jd6WyWTZPyHQ169wup3lWzAwcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d68c4253f9b013107f44c5779efe2087"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:56:01</sys_created_on>
+        <sys_id>c0e0c91e754513107f440ff734b1ba52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:01</sys_updated_on>
+        <ui_id>ad8b976c-f4f9-4cbc-b6c3-53d704ceae6f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPgBIIlPVtalVpUluktupL11mObcCqsTPb4aOI/77rOAkR0A4kqrXaG7kfvuden2Obp1XAaXAeDEZxGOKoNzgLw243DPv9LsFRknT7JAmTOAmagcRTBpEWJ4LB5wyLzH0vkJEETTRSMlFYUxSWv7gcI4vNCwRTblKBl49FzrAKaDz4ADLhgmomg/On52aQYg3FLNPB+WrLdShagRMmIPShgLuF3i7T6hPlPm+7rqc1br1DaeqghM2ALSyTlAGGERaGNYMplhRbpZeVRTNMh1JsDBMuLawYuOCF4a9QdxC6uBGDrgjzvuoTFbPy5tEltvje6ozYTBehZKI4YcbPg7IRzoS9qNt8wDC1XEmf4tv22UpkU3nrxxFUC5RbA5bMAAiWukYd8qKN0f1Eze9KlFdc5jMpnEIRLKovbK3mSWYdnlXABJvCQmiK09RRItVqxvNkwDJtjwV8tEdCzaGo4WPZxsQBb8NccfsK7Je5+RFr7rq4gWUgGQBxAQxBfguNynQ+yhkiIjO5Q2Np/FrBuhmYpbkQ2JhN5zBy9DtzuP0cio6RH5pLIZqn9jssMWNFc+vmQYLphRvKESUpdyhMTTVsmgq1ZOxnBul0tboA2lhGUdQmmYYJ2/X6l5kobd1QchiwQBkcR70OZTFpxSSMW3H/LG7hiA5aSafX6yVxxJJ+2OaWTdvW1YGFc4qv17tK/Gc4Tin4fNql4C/q4963BYX0d2zX+xYopB+dTPrQx1cSPxT/fNo/Xs1+BH+RNDl7l2S9DZ+ME4SfZU3Tu+o6mucHQCh5PnTMbCTLt1AVNB9xJui+G+7KObZuuM7/ecN9SpIDIIr87nEpuMyfKwD0o9gfvn/EftviWU6vDfdzGzZkVwO4YVXj9WglHACnVMI91G48eDx7IJbnfU6Z7bO+NBYC6J5MAN3OaQSwqtqsBrln5uUL1e1mGf/q4vF2vLvGa/faep/AjqoZHVuzs94VcPcoBdfJ5j2Xb3DuxE/ZNxTZ/MgjYAKpRT3k9YvmnI6Z3VQvo6iycyxe9vkLxqFyo/L2PuBZHL8r2360kSgoBWlmYPPq7+Jo9wCJjj47DgBRzuEGLxp3FYq90IrzAyTOxvmm1A+QH5W1YHd8wpfip71CI3jEvim+qOm9X+Jv5OkU8PwHChWkgUsRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0e0c91e754513107f440ff734b1ba52"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>40d0e4ee-9b3b-41e4-981e-05f53e2762ce</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>568c4253f9b013107f44c5779efe2088</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>e9d95e93-6e1b-412b-85c8-af90ce852f80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WbU/bMBD+K8if2yhu06z02wTiEwNpIL6w1XLsa2vNTYLtFLqK/76z80JgoK0wTUKiUiX7fPf43p5zrndESTIjqYT48JCmYkzH41Ecj6YJzdJxRkdyzIFmZEByvgbU3HBdgcV9WKDArgrjmAQrjCqdKvJvVRyP5W6X0MlIQiKGiYiTYZJ+SoacyukwG00mkyyhkKVxpBysI/yXmjtg/o77+/mbwHrGCOWRiy1Ai3NkAC+SjEaiMgZyhzqO2x9MoHhZmO0rvO+bIxy3Vi3zNWKzpSmqcn/Epwg+JRUwiXe0YCmk+JumQ6AyQ8RJOswElUM6odMpzWKxgCQSXItKh3hbe4Ra8xxX6Cvznu/v3WN77xvfMsow6U7hja+o2CP7XtEYF76MzMBNpQzI/aFfQupfonLrTBXO7Rtu6MP4LsDVpikXymFebMBgFWrJgmsLc+u6itI5ti3HWnkvNWygyWOMTJPKIj22Vx+E+yDcB+H+A+HESmmJvUpm198HpOQGWeLAkNnuydHfvp2aZ6BR9USBlvaZx9RtS7/veFk/rrX8tDG+bA4PrprDwkjvFB0QuHOQS0BvQpwD0rUMmflcDAiyUJ7nettprFTuEJR43TurfuL1NI3Dz2svAIMUUGt0W9aMolq8OOaOX4QaVKZRFatCCQwppEfCglfaHfVltcJ5GBe1ieOZbq0LXa3zszo5pANoJx9KKotOQOmj9f7XwS0uVsXt19bJE5WHvDSB6gLL3O24c0ZllfPu7AhoCKRf87JU+ZKVptioYIyurKOlxk200MWtH7c4IaK6q5FAjkcnKD8O4itulA/iC8Kg8f2A2K090jhVHkLBHLKbyntSB9aEwEIWQgrCMA7GYZx+Dv3cOH4/aD/UKMSTF5sNkofe6mE+fKzdMZsLtjJ4bVZwI1ncrnz4frz8/t6cdwoHl7XCnvz4s8stPy5DKzwfQkuRp7LTvu3BWX3QUCP+V9SYvidSNGG8e1a8xIXvvwBdfVTCtgwAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=568c4253f9b013107f44c5779efe2088"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>d28c4253f9b013107f44c5779efe2089</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>0577eee0-f30a-460b-b9d0-214f24a2391c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPbeU0pSt9m9ohTWIgAeJlA8uxb1trrp3ZTqGr+t93nbgfKwyBxMOY1qfmfuWc63OcryuiJBkS2pU0O8n6Is/yvEtpd9DLin5eZF2ZcwAgLWL4HLBywXUFHp/rPxgI3H/3bAoGHA8gv1WU5jK4Cu6CDVyzOt9EVys66Mo+/9BvTyCj7V5OB+3BcVG0BeVZBrnoDfonnZGtTFiv74Sdlxpw5v4MemcX4GQFvwcdcKkMeM9KcAJM4FPYNpjCcofpKfOBhyo1KcNKZ6cOm5COVL7UfHnzb7ESM6WlA0OGX29bpOQODzGAI8PVQeqlKtC8AI2lpwq09E/IIizLen+ALHFzrJFJEz9LzdcpeXSTktbJCCqjtEXgIYCRgHgmXHtokTk3kgfrlmQYD6BF4lYujF5uK2bKBBxLYu2DVz8RQNan9S9WTwBpCmgqto8snXgTnox54Fc4X4TKpVIxs0ogqXpBEia80mG0H2sKLsqgrGlaAi/0ptvqam7Om/WQ7YCNwDBSeQQBZWQb8TfkJlcze3+5AXmqTL2ZRFRbwfX2iYfgVFGFCGdFQMMc57A5L8soClTBQtXNCGXemWp86Ey0vcd3ejU1HS4i7g7ulndOMT6uwzfcqUjiC47B5nWL+KUfae79jgrukP2oIpKGWKLA6i3UK2C1LGKzcKoMH/FVC0jA16106fTgWbllO3U5ECiRvUtntRqhCqKJso6oHO4KrfXYxa92wAsgbRxwucF0iDE5QFpR1Qei5IH8xylz9Hm8r/23kn7vv+j/YtEXx88pTJzsBLU3cyf8B+aNYDPH0vXPKIuXqV0CsN0X4bETPqWio4v9oteZ4wXQN+a4riXxNJXNF+Iwdrbfe3TeJJI7jt/MHYP35I5E493b40+muP0FKFj0G4AKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d28c4253f9b013107f44c5779efe2089"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4a8c4253f9b013107f44c5779efe204c^sys_idNOT IN968c4253f9b013107f44c5779efe2082,de8c4253f9b013107f44c5779efe2083,de8c4253f9b013107f44c5779efe2084,00e0c91e754513107f440ff734b1ba59"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3d8c0253f9b013107f44c5779efe20d1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>968c4253f9b013107f44c5779efe2082</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>d9308558-a3c0-48cb-bce8-ab0defbc58dc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPATkJyShviKrSpK6VVtSXrYpuHAesOXYWO1CG+O+7jsOHWqa12x73ho/vvT7n5B6xI7q1dWvNQs+MEUtFpl+eAiKUw/D3jiioOJkSplUhrNAq64CArEG27uJOD2bMijUfLHhVS7DcDGZrEBJy6eoKYRDdPr6xnK2ELBre86ihwdcsb8h09+JKFDitpFCGVyxkcZTGEaXRZBzmaZyHUREDhxgH4mAusXR+EDC47ZDgl8rstna4sY1Qy/582095OIC6KRyrkAaEP1uuCo58SpCGB6QCVYDVzfaINByKeyVPwEooi+OIK3424gc+GCWJKyw5SmTcXx6PWW+jh8trsIBUWmbbpi9lKy0YN96cgpfQSjs/x3zBfe2k+hbbee67tWwrdecdIccBh6+GSGuQBK+dUke911E+rPTm84HljVCdK/2l1Azk8QQWvctb6/jsCJe8wkFZBXWNjmZ1o9eia0Yu1Wgp8TAqpd7go24vR8Ac8REaC6MbxK87+BEa4VR8wjHY7GnmYATLuh3GcWgTJ/uAmK2ZSzDmJBLdzb63jqKX3IvLvD+uhTWitn5fex374HUkztKw29FJVKTwIR2WPKTDcUwnw0mS50NGIQx5zMaT9Go0162y+/3XltK4oK9T8qdj3peeK0jKJKTJ5fSM00vpuZCbd0Ym+k1k3Pd6Y2Iopf8j89eRESbzi95r6x7/h4l5cvHwbx69ZsIgtYXDPh7+a9zFFpdLsHNoo5tvTtQJ2/8EJZu0YrUGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7d8c0253f9b013107f44c5779efe20d3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>d9308558-a3c0-48cb-bce8-ab0defbc58dc</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>de8c4253f9b013107f44c5779efe2083</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>93249d12-eada-444a-b41b-016d4dcdd2a4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d8c6b2c3b0f453107f44c163a452cfe9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>de8c4253f9b013107f44c5779efe2084</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miI8cR/JWtapU6e4qpVVfTlW02EtinbE52yTlEP/91oHQqo99gh3vzs4MZmCm823n3bO5cU4eNNv+fo2Y1AGj94FpaJBtmfTYOBaxE6gu1MOQlJko4HuxqjFNVus8KVflt6pa8QTSFHO+LotNvENurHDjSKNCulZB//J1Bn6USlicRbZgSZtHy7bDpyMpaEG6EfUmTTY8z4o8S5KsXKdVkVdpJnJAURChggoVtT7M7j6Z9X0bSjtJmIEf88xuQekRRGRJxPDNoxZI62tQDiPWgBbgje3Z1tuOAIsgHrXql46j1J7oWOh9c/IfbUyTJDTWSIY4TodLuZ9znOD6Djw8ETX3nZ1b+dFIjm6KQmANnfK3H7Gp4bH10uhpxEOlrtNGdY3+NSXBFoLrZyOkcyQC22A0SJ991E9Hc95dVd5LfQllPlSGg1oq8N7KqvNBz8BQYUNE+wbaVurDvrXmJC/DpKWJD4qKuFbmTEvDFY2BB+Ex5QrxPeF3F/gFrAwufhINDY8Rc727VeDcuxcKcf+3C0omZ7OH/RRDGOFWtv6GFpxwlju+hls/cS+ZculIwnPAHq7/Sjjo6QZJ/hE6G/sniH/Hxv91T7IUdQMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">67d0891e754513107f440ff734b1ba91</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Generate Employee Onboarding Tasks">4a8c4253f9b013107f44c5779efe204c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>4152de4c-4c04-4674-a1d8-b2555b41eb60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:56:01</sys_created_on>
+        <sys_id>00e0c91e754513107f440ff734b1ba59</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:02</sys_updated_on>
+        <ui_id>40d0e4ee-9b3b-41e4-981e-05f53e2762ce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5WfQxQIoYW3iq7SpK5IK+rLVkU3tgNWHTuzHT6G+O+7zgeglWl02+Pe4uPre8859lF2RFeurJyd61trxUKRyZeXgAjlMfzeEcHIhOQR5P0x7dN4MIoHUTS4GfazUZz1BywGDjEJiIKCYyXVigkntEprICArkJXfeNRXHzbCOqEWVzOVaTDMf87BvmIVE7aUsH2+qJguhWSGt1xLMDjJcUMmu5+2LuUuIeMSS6cd+auHGvm1KrctPW6dQV7t+qHt8tSB2jDPqh8FhG8cV4wjnxyk5QEpQDFw2mwPiOHAZkoegaVQDtsRX7yx4jsOHCSJL8w5SqS82Tws09bEBs7vwAFSqairTFtKl1pQbhtzGM+hkm56ijUFs9JLbY44yGR3WsuqUI+NI+TQoLszRCqLJHjplXrqrY78aanXnzuW90LVrrSbUlOQhxU49C6rnOezI1zyAhulBZQlOpqWRq9EfRi5FOFC4iLMpV7jUP92Q6CeeIjGQniP+F0NP4MRXsUnbIOHG5oZWEHT+p1jO7SJk31A7NZOJVh7FInupt8qT7GR3IpLG3/8EWpE6W5x8oq3OvZBG5sxJHnSj5LzT284OvPAThKz2wG7ycbXI9rLh/m4N6QZ7WUjGveSmF1HQ8qBj/Jwqivl9vuvVRTFLHqbpT9t876UXSD1TcrOy39PtAa/iZa/1wuTFUXR/2j9dbSETZtAtNrq4f8wWS8+Hs3Mg9dUWKQ299jH7r/lN7b4uAQ9hdbavHpRR2z/A5+csV8BBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4a8c4253f9b013107f44c5779efe204c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>168c4253f9b013107f44c5779efe2078</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4a8c4253f9b013107f44c5779efe204c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_id>de8c4253f9b013107f44c5779efe2060</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 04:44:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4a8c4253f9b013107f44c5779efe204c"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>be44b28fb0b453107f44c163a452cf03</sys_id>
+        <latest_snapshot>4a8c4253f9b013107f44c5779efe204c</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=be44b28fb0b453107f44c163a452cf03^sys_idNOT INd28c4253f9b013107f44c5779efe20af"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"d28c4253f9b013107f44c5779efe20af","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>be44b28fb0b453107f44c163a452cf03</plan_id>
+        <snapshot>a6d5c51a758513107f440ff734b1ba28</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 04:44:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d28c4253f9b013107f44c5779efe20af</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:56:04</sys_updated_on>
+        <trigger display_value="">3ce0c91e754513107f440ff734b1baeb</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=be44b28fb0b453107f44c163a452cf03"/>
+</record_update>

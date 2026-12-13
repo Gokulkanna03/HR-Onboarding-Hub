@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="c4220983b0b013107f44c163a452cf91" extends="task" label="Onboarding Task" max_length="40" name="x_snc_hr_onboard_0_onboarding_task" type="collection">
+        <element label="Employee" mandatory="true" max_length="32" name="employee" reference="x_snc_hr_onboard_0_employee_onboarding" type="reference"/>
+        <element choice="1" choice_field="task_category" choice_table="x_snc_hr_onboard_0_onboarding_task" label="Task Category" mandatory="true" max_length="40" name="task_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Induction" sequence="600" value="induction"/>
+                <element inactive_on_update="false" label="Compliance" sequence="800" value="compliance"/>
+                <element inactive_on_update="false" label="Document Verification" sequence="100" value="document_verification"/>
+                <element inactive_on_update="false" label="IT Provisioning" sequence="300" value="it_provisioning"/>
+                <element inactive_on_update="false" label="Training" sequence="700" value="training"/>
+                <element inactive_on_update="false" label="Payroll" sequence="400" value="payroll"/>
+                <element inactive_on_update="false" label="Facilities" sequence="500" value="facilities"/>
+                <element inactive_on_update="false" label="Background Verification" sequence="200" value="background_verification"/>
+            </choice>
+        </element>
+        <element label="Employee Instructions" max_length="4000" name="employee_instructions" type="string"/>
+        <element label="Escalation Level" max_length="40" name="escalation_level" type="integer"/>
+        <element label="Employee Action Required" max_length="40" name="employee_action_required" type="boolean"/>
+        <element default="true" label="Mandatory Task" max_length="40" name="mandatory_task" type="boolean"/>
+        <element label="Overdue" max_length="40" name="overdue" type="boolean"/>
+        <element label="Completion Date" max_length="40" name="completion_date" type="glide_date_time"/>
+        <element label="Last Reminder Sent" max_length="40" name="last_reminder_sent" type="glide_date_time"/>
+        <element label="Day 1 Critical" max_length="40" name="day_1_critical" type="boolean"/>
+    </element>
+</database>

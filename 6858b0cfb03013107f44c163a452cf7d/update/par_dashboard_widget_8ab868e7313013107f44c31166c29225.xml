@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">0bcb6b57f93453107f44c5779efe2056</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1k8rnum2e0bagea0vfao","filterName":"Onboarding Status","filterCustomId":"","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"field":"onboarding_status","fieldType":"choice","table":"x_snc_hr_onboard_0_employee_onboarding","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"onboarding_status","table":"x_snc_hr_onboard_0_employee_onboarding","primaryKey":"sys_id"}},{"type":"table","payload":{"isInHierarchy":true,"field":"employee.onboarding_status","starting_at":"","table":"x_snc_hr_onboard_0_onboarding_task","operator":{"starting_at":"","hierarchy_id":"","type":"hierarchy"},"primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"c7cb6b57f93453107f44c5779efe2052","isDashboard":true,"isGroup":false,"value":[]}</component_props>
+        <h>5</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.8ab868e7313013107f44c31166c29225","message":"Onboarding Status"},{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.8ab868e7313013107f44c31166c29225","message":"Apply"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 16:07:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8ab868e7313013107f44c31166c29225</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>par_dashboard_widget_8ab868e7313013107f44c31166c29225</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 04:11:08</sys_updated_on>
+        <visualization/>
+        <w>8</w>
+        <widget_props/>
+        <x>13</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_hr_onboard_0_onboarding_task</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Auto Assign Onboarding Tasks</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[
+(function executeRule(current, previous /*null when async*/) {
+
+    // Get the actual stored task category value
+    var category = current.getValue('task_category');
+
+    // Map task categories to assignment groups
+    var groupMap = {
+        'it_provisioning': 'Onboarding IT',
+        'document_verification': 'HR Admin',
+        'background_verification': 'HR Admin',
+        'payroll': 'Onboarding Payroll',
+        'facilities': 'Onboarding IT',
+        'induction': 'Onboarding Training',
+        'training': 'Onboarding Training',
+        'compliance': 'HR Admin'
+    };
+
+    // Run only on insert or task category change
+    if (current.operation() != 'insert' &&
+        !current.task_category.changes()) {
+        return;
+    }
+
+    var groupName = groupMap[category];
+
+    if (!groupName) {
+        return;
+    }
+
+    // Find the matching assignment group
+    var group = new GlideRecord('sys_user_group');
+    group.addQuery('name', groupName);
+    group.setLimit(1);
+    group.query();
+
+    if (group.next()) {
+
+        // Automatically assign the correct group
+        current.setValue(
+            'assignment_group',
+            group.getUniqueValue()
+        );
+
+        // Clear the previously assigned user
+        current.setValue('assigned_to', '');
+
+    } else {
+        gs.warn('Assignment group not found: ' + groupName);
+    }
+
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 18:10:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cf3481bdd88953107f44a7e25bf7928d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Assign Onboarding Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>sys_script_cf3481bdd88953107f44a7e25bf7928d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 18:10:29</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=cf3481bdd88953107f44a7e25bf7928d"/>
+</record_update>

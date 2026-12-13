@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ba397c03b07013107f44c163a452cffc" label="Employee Onboarding" max_length="40" name="x_snc_hr_onboard_0_employee_onboarding" type="collection">
+        <element display="true" label="Employee Name" mandatory="true" max_length="100" name="employee_name" type="string"/>
+        <element label="Personal Email" mandatory="true" max_length="254" name="personal_email" type="string"/>
+        <element label="Designation" max_length="100" name="designation" type="string"/>
+        <element label="Joining Date" mandatory="true" max_length="40" name="joining_date" type="glide_date"/>
+        <element label="Readiness Percentage" max_length="40" name="readiness_percentage" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element label="Employee User" max_length="32" name="employee_user" reference="sys_user" type="reference"/>
+        <element choice="3" default="low" label="Risk Level" max_length="255" name="risk_level" read_only="true" read_only_option="display_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Critical" sequence="3" value="critical"/>
+            </choice>
+        </element>
+        <element label="Total Tasks" max_length="40" name="total_tasks" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element choice="3" default="not_started" label="Onboarding Status" max_length="255" name="onboarding_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ready for Day 1" sequence="2" value="ready_for_day_1"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="5" value="cancelled"/>
+                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="On Hold" sequence="4" value="on_hold"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+            </choice>
+        </element>
+        <element label="Employee ID" mandatory="true" max_length="40" name="employee_id" type="string"/>
+        <element label="Completion Date" max_length="40" name="completion_date" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
+        <element default="False" label="Tasks Generated" max_length="255" name="tasks_generated" read_only="true" read_only_option="display_read_only" type="boolean"/>
+        <element label="Department" mandatory="true" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element label="Work Location" max_length="32" name="work_location" reference="cmn_location" type="reference"/>
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element choice="3" default="empty" label="Employment Type" mandatory="true" max_length="255" name="employment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Fresher" sequence="1" value="fresher"/>
+                <element inactive_on_update="false" label="empty" sequence="0" value="empty"/>
+                <element inactive_on_update="false" label="Contractor" sequence="4" value="contractor"/>
+                <element inactive_on_update="false" label="Intern" sequence="3" value="intern"/>
+                <element inactive_on_update="false" label="Experienced" sequence="2" value="experienced"/>
+            </choice>
+        </element>
+        <element label="Overdue Tasks" max_length="40" name="overdue_tasks" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element label="Completed Tasks" max_length="40" name="completed_tasks" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <index name="index">
+            <element name="employee_user"/>
+        </index>
+        <index name="index2">
+            <element name="work_location"/>
+        </index>
+        <index name="index3">
+            <element name="manager"/>
+        </index>
+        <index name="index4">
+            <element name="department"/>
+        </index>
+    </element>
+</database>

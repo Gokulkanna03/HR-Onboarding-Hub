@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="HR Onboarding Assistant">832e57792d8113107f44764595dbd39e</agent>
+        <description>Retrieve the onboarding status and progress of an authorized employee.</description>
+        <display_mode>inline</display_mode>
+        <display_output>false</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>832e57792d8113107f44764595dbd39e</entity_id>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"crudInputs","value":{"operation":"lookup","table":{"value":"x_snc_hr_onboard_0_employee_onboarding","displayValue":"Employee Onboarding"},"query":"employee_userDYNAMIC90d1921e5f510100a9ad2572f2b477fe","returnFields":[{"name":"completed_tasks","label":"Completed Tasks","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"completed_tasks","sublabel":"completed_tasks"},{"name":"completion_date","label":"Completion Date","type":"glide_date_time","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"completion_date","sublabel":"completion_date"},{"name":"employee_name","label":"Employee Name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"employee_name","sublabel":"employee_name"},{"name":"onboarding_status","label":"Onboarding Status","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"onboarding_status","sublabel":"onboarding_status"},{"name":"risk_level","label":"Risk Level","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"risk_level","sublabel":"risk_level"},{"name":"total_tasks","label":"Total Tasks","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"total_tasks","sublabel":"total_tasks"},{"name":"joining_date","label":"Joining Date","type":"glide_date","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"joining_date","sublabel":"joining_date"},{"name":"readiness_percentage","label":"Readiness Percentage","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"readiness_percentage","sublabel":"readiness_percentage"},{"name":"overdue_tasks","label":"Overdue Tasks","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"overdue_tasks","sublabel":"overdue_tasks"}],"limit":"1","orderBy":"sys_created_on","sortType":"z_to_a"},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Get Employee Onboarding Status</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message/>
+        <post_processing_script/>
+        <pre_message/>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:22:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>499fa73d2d0513107f44764595dbd3be</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Get Employee Onboarding Status</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_499fa73d2d0513107f44764595dbd3be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 17:48:47</sys_updated_on>
+        <timeout/>
+        <tool display_value="Get Employee Onboarding Status">899fa73d2d0513107f44764595dbd3b7</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions>undefined</transformation_instructions>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+</record_update>

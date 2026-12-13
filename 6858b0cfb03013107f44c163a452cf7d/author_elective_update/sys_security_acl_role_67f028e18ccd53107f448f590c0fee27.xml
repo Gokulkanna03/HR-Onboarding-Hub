@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:41:32</sys_created_on>
+        <sys_id>67f028e18ccd53107f448f590c0fee27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_snc_hr_onboard_0.onboarding_fulfillment</sys_name>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_security_acl display_value="">a0b0a8698ccd53107f448f590c0fee09</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_67f028e18ccd53107f448f590c0fee27</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:41:32</sys_updated_on>
+        <sys_user_role display_value="x_snc_hr_onboard_0.onboarding_fulfillment" name="x_snc_hr_onboard_0.onboarding_fulfillment">451d80e18c4d53107f448f590c0fee41</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</application>
+        <file_path/>
+        <instance_id>2105706197b0175007d2fd81c153afb3</instance_id>
+        <instance_name>sya-nov-3729-0029</instance_name>
+        <name>sys_security_acl_role_67f028e18ccd53107f448f590c0fee27</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:41:32</sys_created_on><sys_id>67f028e18ccd53107f448f590c0fee27</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.x_snc_hr_onboard_0.onboarding_fulfillment</sys_name><sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package><sys_policy/><sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope><sys_security_acl display_value="">a0b0a8698ccd53107f448f590c0fee09</sys_security_acl><sys_update_name>sys_security_acl_role_67f028e18ccd53107f448f590c0fee27</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:41:32</sys_updated_on><sys_user_role display_value="x_snc_hr_onboard_0.onboarding_fulfillment" name="x_snc_hr_onboard_0.onboarding_fulfillment">451d80e18c4d53107f448f590c0fee41</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>1148516378</payload_hash>
+        <record_name>.x_snc_hr_onboard_0.onboarding_fulfillment</record_name>
+        <reverted_from/>
+        <source>2458b0cfb03013107f44c163a452cf83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:41:32</sys_created_on>
+        <sys_id>ab0124a98ccd53107f448f590c0feea6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a25763e0370000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:41:32</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>6f0124a9c4cd5310908350f3c33acaa5</update_guid>
+        <update_guid_history>6f0124a9c4cd5310908350f3c33acaa5:1148516378</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value=".x_snc_hr_onboard_0.onboarding_fulfillment">5f9abbadd84153107f44a7e25bf792c6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 12:32:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>053e35cc2795477c88aa0baac5c110c4</sys_id>
+        <sys_metadata>67f028e18ccd53107f448f590c0fee27</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_snc_hr_onboard_0.onboarding_fulfillment</sys_name>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_parent display_value="x_snc_hr_onboard_0_onboarding_task.*">a0b0a8698ccd53107f448f590c0fee09</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_scope_delete display_value="">62731daa4827410aab619841341c7e71</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_67f028e18ccd53107f448f590c0fee27</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_67f028e18ccd53107f448f590c0fee27">ab0124a98ccd53107f448f590c0feea6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 12:32:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

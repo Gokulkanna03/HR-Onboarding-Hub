@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <role display_value="x_snc_hr_onboard_0.onboarding_manager" name="x_snc_hr_onboard_0.onboarding_manager">a57d80258c4d53107f448f590c0fee9b</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:16:37</sys_created_on>
+        <sys_id>bf9d44258c4d53107f448f590c0fee16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a57d80258c4d53107f448f590c0fee9b</sys_name>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>sys_embedded_help_role_bf9d44258c4d53107f448f590c0fee16</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:16:37</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

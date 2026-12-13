@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">0bcb6b57f93453107f44c5779efe2056</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Onboarding Task","sourceType":"table","tableOrViewName":"x_snc_hr_onboard_0_onboarding_task","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19ocl9vbmJvYXJkXzBfb25ib2FyZGluZ190YXNrMTc5NjIxNTI2NzI1NQ==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":false,"headerTitle":"Tasks by Assignment Group","headingLevel":2,"description":"Displays onboarding task workload across assignment groups.","showBorder":true,"bareBorder":false,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19ocl9vbmJvYXJkXzBfb25ib2FyZGluZ190YXNrMTc5NjIxNTI2NzI1NQ==","id":"ZEdGaWJHVjRYM051WTE5b2NsOXZibUp2WVhKa1h6QmZiMjVpYjJGeVpHbHVaMTkwWVhOck1UYzVOakl4TlRJMk56STFOUT09MTc5NjIxNTI3MjE3MQ==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19ocl9vbmJvYXJkXzBfb25ib2FyZGluZ190YXNrMTc5NjIxNTI2NzI1NQ==","groupByField":"assignment_group","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"sortBy":"value","sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"5awhpxwn","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user"}</component_props>
+        <h>17</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.a9d97713f9b453107f44c5779efe2044","message":"Onboarding Task"},{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.a9d97713f9b453107f44c5779efe2044","message":"Tasks by Assignment Group"},{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.a9d97713f9b453107f44c5779efe2044","message":"Displays onboarding task workload across assignment groups."},{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.a9d97713f9b453107f44c5779efe2044","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.0bcb6b57f93453107f44c5779efe2056.a9d97713f9b453107f44c5779efe2044","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 12:42:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a9d97713f9b453107f44c5779efe2044</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>par_dashboard_widget_a9d97713f9b453107f44c5779efe2044</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 04:11:09</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>43</y>
+    </par_dashboard_widget>
+</record_update>

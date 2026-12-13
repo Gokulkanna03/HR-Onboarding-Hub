@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Manages employee onboarding, verifies employee documents, monitors onboarding progress, and coordinates onboarding activities.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>tFt8JyLtbfjQZ+irvb1lgThfRPQgHTpJqD6wAYdHSUY=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_hr_onboard_0.onboarding_hr</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>onboarding_hr</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:09:10</sys_created_on>
+        <sys_id>69bb84218c4d53107f448f590c0fee51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_hr_onboard_0.onboarding_hr</sys_name>
+        <sys_package display_value="HR Onboarding Hub" source="x_snc_hr_onboard_0">6858b0cfb03013107f44c163a452cf7d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HR Onboarding Hub">6858b0cfb03013107f44c163a452cf7d</sys_scope>
+        <sys_update_name>sys_user_role_69bb84218c4d53107f448f590c0fee51</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:09:10</sys_updated_on>
+    </sys_user_role>
+</record_update>
